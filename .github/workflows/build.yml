@@ -1,5 +1,3 @@
-
-
 name: Build
 
 on:
@@ -8,6 +6,9 @@ on:
   pull_request:
     branches: [ main, master ]
   workflow_dispatch:
+
+permissions:
+  contents: write
 
 jobs:
   build:
@@ -33,6 +34,10 @@ jobs:
             "https://cdn.discordapp.com/attachments/1582835563113750528/1582915640044294346/create_aviate-0.1.0-beta.jar?ex=6b2bbcd1&is=6b2a6b51&hm=175d4ad82cfe06eed16984d6d91a4ef4d3c7826c056721751a1d3ab9a108ff87" \
             -o libs/create_aviate-0.1.0-beta.jar
 
+      - name: Read mod version
+        id: version
+        run: echo "version=$(grep '^mod_version=' gradle.properties | cut -d= -f2 | tr -d '\r ')" >> "$GITHUB_OUTPUT"
+
       - name: Build mod with Gradle
         run: ./gradlew build
 
@@ -44,4 +49,18 @@ jobs:
             build/libs/*.jar
             !build/libs/*-sources.jar
             !build/libs/*-slim.jar
+
+      - name: Publish prerelease
+        if: github.event_name != 'pull_request' && (github.ref == 'refs/heads/main' || github.ref == 'refs/heads/master')
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ steps.version.outputs.version }}
+        run: |
+          TAG="v${VERSION}-build.${GITHUB_RUN_NUMBER}.${GITHUB_RUN_ATTEMPT}"
+          mapfile -t JARS < <(find build/libs -maxdepth 1 -name '*.jar' ! -name '*-sources.jar' ! -name '*-slim.jar')
+          gh release create "$TAG" "${JARS[@]}" \
+            --title "Aviate Tweaks ${TAG}" \
+            --prerelease \
+            --generate-notes \
+            --target "$GITHUB_SHA"
 

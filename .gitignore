@@ -2,6 +2,7 @@
 build/
 run/
 logs/
+libs/*
 *.class
 .idea/
 .vscode/

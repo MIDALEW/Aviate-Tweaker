@@ -1,0 +1,18 @@
+{
+  "type": "create:filling",
+  "ingredients": [
+    {
+      "item": "minecraft:bucket"
+    },
+    {
+      "type": "neoforge:single",
+      "amount": 1000,
+      "fluid": "create_aviate:antifreeze"
+    }
+  ],
+  "results": [
+    {
+      "id": "create_aviate:antifreeze_bucket"
+    }
+  ]
+}

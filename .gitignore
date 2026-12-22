@@ -1,0 +1,12 @@
+.gradle/
+build/
+run/
+logs/
+*.class
+.idea/
+.vscode/
+.settings/
+.eclipse/
+.project
+create_aviate-0.1.0-beta.jar
+

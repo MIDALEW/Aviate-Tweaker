@@ -1,0 +1,26 @@
+{
+  "type": "create:mechanical_crafting",
+  "accept_mirrored": true,
+  "category": "misc",
+  "key": {
+    "I": {
+      "item": "create:iron_sheet"
+    },
+    "W": {
+      "item": "create_aviate:wooden_propeller_blade"
+    },
+    "A": {
+      "item": "create:andesite_alloy"
+    }
+  },
+  "pattern": [
+    " I ",
+    "IWI",
+    " A "
+  ],
+  "result": {
+    "count": 1,
+    "id": "create_aviate:reinforced_propeller_blade"
+  },
+  "show_notification": false
+}

@@ -1,0 +1,38 @@
+modLoader="javafml"
+loaderVersion="${loader_version_range}"
+license="${mod_license}"
+
+[[mods]]
+modId="${mod_id}"
+version="${mod_version}"
+displayName="${mod_name}"
+description='''
+A small addon for Create: Aviate. It makes Aviate's hard-coded modifier keys
+(Alt, Ctrl, Shift and the undo key) rebindable in Options > Controls and adds
+crafting and Create machine recipes for Aviate items that had none.
+'''
+
+[[mixins]]
+config="aviate_tweaks.mixins.json"
+
+[[dependencies.${mod_id}]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.0,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.${mod_id}]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1,1.22)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.${mod_id}]]
+modId="create_aviate"
+type="required"
+reason="This addon only exists to adjust Create: Aviate."
+versionRange="[0.1.0-beta,)"
+ordering="AFTER"
+side="BOTH"

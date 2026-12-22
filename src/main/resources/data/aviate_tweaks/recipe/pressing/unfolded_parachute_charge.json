@@ -1,0 +1,13 @@
+{
+  "type": "create:pressing",
+  "ingredients": [
+    {
+      "item": "create_aviate:parachute_charge"
+    }
+  ],
+  "results": [
+    {
+      "id": "create_aviate:unfolded_parachute_charge"
+    }
+  ]
+}

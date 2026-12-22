@@ -1,0 +1,62 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "create:brass_sheet"
+  },
+  "loops": 1,
+  "results": [
+    {
+      "id": "create_aviate:altimeter"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "aviate_tweaks:incomplete_altimeter"
+        },
+        {
+          "item": "minecraft:glass_pane"
+        }
+      ],
+      "results": [
+        {
+          "id": "aviate_tweaks:incomplete_altimeter"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "aviate_tweaks:incomplete_altimeter"
+        },
+        {
+          "item": "minecraft:redstone"
+        }
+      ],
+      "results": [
+        {
+          "id": "aviate_tweaks:incomplete_altimeter"
+        }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        {
+          "item": "aviate_tweaks:incomplete_altimeter"
+        }
+      ],
+      "results": [
+        {
+          "id": "aviate_tweaks:incomplete_altimeter"
+        }
+      ]
+    }
+  ],
+  "transitional_item": {
+    "id": "aviate_tweaks:incomplete_altimeter"
+  }
+}

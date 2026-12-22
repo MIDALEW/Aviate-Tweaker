@@ -1,0 +1,33 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "com.mdlw.aviatetweaks.mixin",
+  "plugin": "com.mdlw.aviatetweaks.compat.AviateTweaksMixinPlugin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "SableBootsGripCompatMixin"
+  ],
+  "client": [
+    "AirfoilDiagramScreenMixin",
+    "AirfoilLinePickerMixin",
+    "AirframeAdjustmentOverlayDragStateMixin",
+    "BrushColourScreenMixin",
+    "CableEditorControlsMixin",
+    "CableModuleOverlayMixin",
+    "GearAdjustmentOverlayDragMixin",
+    "GearAdjustmentOverlayWheelDragMixin",
+    "GunAlignmentScreenMixin",
+    "GunFireControlScreenMixin",
+    "GunMountRendererMixin",
+    "RangefinderMixin",
+    "RatchetPanelMixin",
+    "RedstoneMotorScreenMixin",
+    "StencilClientMixin",
+    "StencilScreenMixin",
+    "ValueSliderScreenMixin",
+    "WingShapeEditorOverlayMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

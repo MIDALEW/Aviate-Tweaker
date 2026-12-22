@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "create_aviate:symmetric_wing"
+    },
+    {
+      "item": "create_aviate:symmetric_wing"
+    },
+    {
+      "item": "create_aviate:symmetric_wing"
+    },
+    {
+      "item": "create_aviate:symmetric_wing"
+    },
+    {
+      "tag": "c:ingots/zinc"
+    }
+  ],
+  "result": {
+    "id": "create_aviate:copycat_symmetric_wing",
+    "count": 4
+  }
+}

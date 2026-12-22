@@ -1,0 +1,152 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "create:fluid_pipe"
+  },
+  "loops": 2,
+  "results": [
+    {
+      "id": "create_aviate:large_radial_engine"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "aviate_tweaks:incomplete_large_radial_engine"
+        },
+        {
+          "item": "create_aviate:engine_piston"
+        }
+      ],
+      "results": [
+        {
+          "id": "aviate_tweaks:incomplete_large_radial_engine"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "aviate_tweaks:incomplete_large_radial_engine"
+        },
+        {
+          "item": "create_aviate:engine_piston"
+        }
+      ],
+      "results": [
+        {
+          "id": "aviate_tweaks:incomplete_large_radial_engine"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "aviate_tweaks:incomplete_large_radial_engine"
+        },
+        {
+          "item": "create:cogwheel"
+        }
+      ],
+      "results": [
+        {
+          "id": "aviate_tweaks:incomplete_large_radial_engine"
+        }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        {
+          "item": "aviate_tweaks:incomplete_large_radial_engine"
+        }
+      ],
+      "results": [
+        {
+          "id": "aviate_tweaks:incomplete_large_radial_engine"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "aviate_tweaks:incomplete_large_radial_engine"
+        },
+        {
+          "item": "create:shaft"
+        }
+      ],
+      "results": [
+        {
+          "id": "aviate_tweaks:incomplete_large_radial_engine"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "aviate_tweaks:incomplete_large_radial_engine"
+        },
+        {
+          "item": "create:brass_sheet"
+        }
+      ],
+      "results": [
+        {
+          "id": "aviate_tweaks:incomplete_large_radial_engine"
+        }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        {
+          "item": "aviate_tweaks:incomplete_large_radial_engine"
+        }
+      ],
+      "results": [
+        {
+          "id": "aviate_tweaks:incomplete_large_radial_engine"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "aviate_tweaks:incomplete_large_radial_engine"
+        },
+        {
+          "item": "create_aviate:engine_piston"
+        }
+      ],
+      "results": [
+        {
+          "id": "aviate_tweaks:incomplete_large_radial_engine"
+        }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        {
+          "item": "aviate_tweaks:incomplete_large_radial_engine"
+        }
+      ],
+      "results": [
+        {
+          "id": "aviate_tweaks:incomplete_large_radial_engine"
+        }
+      ]
+    }
+  ],
+  "transitional_item": {
+    "id": "aviate_tweaks:incomplete_large_radial_engine"
+  }
+}

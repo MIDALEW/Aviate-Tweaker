@@ -1,0 +1,18 @@
+{
+  "type": "create:filling",
+  "ingredients": [
+    {
+      "item": "minecraft:bucket"
+    },
+    {
+      "type": "neoforge:single",
+      "amount": 1000,
+      "fluid": "create_aviate:octanated_lava"
+    }
+  ],
+  "results": [
+    {
+      "id": "create_aviate:octanated_lava_bucket"
+    }
+  ]
+}

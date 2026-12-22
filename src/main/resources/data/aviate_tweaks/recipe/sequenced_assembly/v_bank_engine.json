@@ -1,0 +1,123 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "create:cogwheel"
+  },
+  "loops": 1,
+  "results": [
+    {
+      "id": "create_aviate:v_bank_engine"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "aviate_tweaks:incomplete_v_bank_engine"
+        },
+        {
+          "item": "create_aviate:engine_piston"
+        }
+      ],
+      "results": [
+        {
+          "id": "aviate_tweaks:incomplete_v_bank_engine"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "aviate_tweaks:incomplete_v_bank_engine"
+        },
+        {
+          "item": "create:shaft"
+        }
+      ],
+      "results": [
+        {
+          "id": "aviate_tweaks:incomplete_v_bank_engine"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "aviate_tweaks:incomplete_v_bank_engine"
+        },
+        {
+          "item": "create:brass_sheet"
+        }
+      ],
+      "results": [
+        {
+          "id": "aviate_tweaks:incomplete_v_bank_engine"
+        }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        {
+          "item": "aviate_tweaks:incomplete_v_bank_engine"
+        }
+      ],
+      "results": [
+        {
+          "id": "aviate_tweaks:incomplete_v_bank_engine"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "aviate_tweaks:incomplete_v_bank_engine"
+        },
+        {
+          "item": "create_aviate:engine_piston"
+        }
+      ],
+      "results": [
+        {
+          "id": "aviate_tweaks:incomplete_v_bank_engine"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "aviate_tweaks:incomplete_v_bank_engine"
+        },
+        {
+          "item": "create:andesite_alloy"
+        }
+      ],
+      "results": [
+        {
+          "id": "aviate_tweaks:incomplete_v_bank_engine"
+        }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        {
+          "item": "aviate_tweaks:incomplete_v_bank_engine"
+        }
+      ],
+      "results": [
+        {
+          "id": "aviate_tweaks:incomplete_v_bank_engine"
+        }
+      ]
+    }
+  ],
+  "transitional_item": {
+    "id": "aviate_tweaks:incomplete_v_bank_engine"
+  }
+}

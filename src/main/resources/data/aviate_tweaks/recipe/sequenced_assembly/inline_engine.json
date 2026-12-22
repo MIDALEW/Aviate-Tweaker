@@ -1,0 +1,107 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "create:shaft"
+  },
+  "loops": 1,
+  "results": [
+    {
+      "id": "create_aviate:inline_engine"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "aviate_tweaks:incomplete_inline_engine"
+        },
+        {
+          "item": "create_aviate:engine_piston"
+        }
+      ],
+      "results": [
+        {
+          "id": "aviate_tweaks:incomplete_inline_engine"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "aviate_tweaks:incomplete_inline_engine"
+        },
+        {
+          "item": "create:cogwheel"
+        }
+      ],
+      "results": [
+        {
+          "id": "aviate_tweaks:incomplete_inline_engine"
+        }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        {
+          "item": "aviate_tweaks:incomplete_inline_engine"
+        }
+      ],
+      "results": [
+        {
+          "id": "aviate_tweaks:incomplete_inline_engine"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "aviate_tweaks:incomplete_inline_engine"
+        },
+        {
+          "item": "create:iron_sheet"
+        }
+      ],
+      "results": [
+        {
+          "id": "aviate_tweaks:incomplete_inline_engine"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "aviate_tweaks:incomplete_inline_engine"
+        },
+        {
+          "item": "create:brass_sheet"
+        }
+      ],
+      "results": [
+        {
+          "id": "aviate_tweaks:incomplete_inline_engine"
+        }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        {
+          "item": "aviate_tweaks:incomplete_inline_engine"
+        }
+      ],
+      "results": [
+        {
+          "id": "aviate_tweaks:incomplete_inline_engine"
+        }
+      ]
+    }
+  ],
+  "transitional_item": {
+    "id": "aviate_tweaks:incomplete_inline_engine"
+  }
+}

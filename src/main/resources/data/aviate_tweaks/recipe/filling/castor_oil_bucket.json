@@ -1,0 +1,18 @@
+{
+  "type": "create:filling",
+  "ingredients": [
+    {
+      "item": "minecraft:bucket"
+    },
+    {
+      "type": "neoforge:single",
+      "amount": 1000,
+      "fluid": "create_aviate:castor_oil"
+    }
+  ],
+  "results": [
+    {
+      "id": "create_aviate:castor_oil_bucket"
+    }
+  ]
+}

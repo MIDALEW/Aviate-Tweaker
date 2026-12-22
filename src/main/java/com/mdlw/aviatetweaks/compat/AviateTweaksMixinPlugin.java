@@ -2,6 +2,7 @@ package com.mdlw.aviatetweaks.compat;
 
 import java.util.List;
 import java.util.Set;
+
 import org.objectweb.asm.Opcodes;
 import org.objectweb.asm.tree.AbstractInsnNode;
 import org.objectweb.asm.tree.ClassNode;
@@ -17,12 +18,10 @@ import org.spongepowered.asm.mixin.extensibility.IMixinInfo;
 public final class AviateTweaksMixinPlugin implements IMixinConfigPlugin {
     private static final Logger LOGGER = LoggerFactory.getLogger("aviate_tweaks");
 
-    private static final String SABLE_COLLISION =
-            "dev.ryanhcode.sable.sublevel.entity_collision.SubLevelEntityCollision";
-    private static final String COLLIDE_DESC =
-            "(Lnet/minecraft/world/entity/Entity;Lnet/minecraft/world/phys/Vec3;"
-                    + "Lnet/minecraft/world/phys/Vec3;Ldev/ryanhcode/sable/api/math/LevelReusedVectors;)"
-                    + "Ldev/ryanhcode/sable/sublevel/entity_collision/SubLevelEntityCollision$CollisionInfo;";
+    private static final String SABLE_COLLISION = "dev.ryanhcode.sable.sublevel.entity_collision.SubLevelEntityCollision";
+    private static final String COLLIDE_DESC = "(Lnet/minecraft/world/entity/Entity;Lnet/minecraft/world/phys/Vec3;"
+            + "Lnet/minecraft/world/phys/Vec3;Ldev/ryanhcode/sable/api/math/LevelReusedVectors;)"
+            + "Ldev/ryanhcode/sable/sublevel/entity_collision/SubLevelEntityCollision$CollisionInfo;";
 
     private static final double STANDS_CONSTANT = 0.6d;
     private static final double HOLDS_CONSTANT = 0.8d;

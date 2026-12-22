@@ -14,6 +14,19 @@ java.toolchain.languageVersion = JavaLanguageVersion.of(21)
 
 repositories {
     flatDir { dirs 'libs' }
+    exclusiveContent {
+        forRepository {
+            maven {
+                name = "Modrinth"
+                url = "https://api.modrinth.com/maven"
+            }
+        }
+        filter { includeGroup "maven.modrinth" }
+    }
+    maven { url = "https://maven.createmod.net/" }         // Ponder, Flywheel
+    maven { url = "https://maven.ithundxr.dev/snapshots" } // Registrate
+
+    //    maven { url = "https://maven.shedaniel.me/" }
 }
 
 neoForge {
@@ -43,10 +56,17 @@ neoForge {
 }
 
 dependencies {
-    // The Aviate jar and the mods it needs are only used at compile time;
-    // they are not bundled into this addon.
-    compileOnly fileTree(dir: 'libs', include: '*.jar')
-    runtimeOnly fileTree(dir: 'libs', include: '*.jar')
+    implementation( fileTree(dir: 'libs', include: '*.jar'))
+    //implementation "me.shedaniel.cloth:cloth-config-neoforge:15.0.166"
+
+    implementation "maven.modrinth:create:${create_version}"
+    implementation "maven.modrinth:copycats:${copycats_version}"
+    implementation "maven.modrinth:create-aeronautics:${aeronautics_version}"
+    implementation "maven.modrinth:create-diesel-generators:${cdg_version}"
+    implementation "maven.modrinth:dashpanels:${dashpanels_version}"
+    implementation "maven.modrinth:sable:${sable_version}"
+    implementation "maven.modrinth:strut-your-stuff:${struts_version}"
+
 }
 
 var generateModMetadata = tasks.register("generateModMetadata", ProcessResources) {

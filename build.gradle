@@ -28,8 +28,11 @@ repositories {
 
     //    maven { url = "https://maven.shedaniel.me/" }
 }
-
 neoForge {
+    accessTransformers {
+        file('src/main/resources/META-INF/accesstransformer.cfg')
+    }
+
     version = project.neo_version
 
     parchment {
@@ -60,6 +63,7 @@ dependencies {
     //implementation "me.shedaniel.cloth:cloth-config-neoforge:15.0.166"
 
     implementation "maven.modrinth:create:${create_version}"
+    compileOnly "net.createmod.ponder:ponder-neoforge:1.0.82+mc1.21.1"
     implementation "maven.modrinth:copycats:${copycats_version}"
     implementation "maven.modrinth:create-aeronautics:${aeronautics_version}"
     implementation "maven.modrinth:create-diesel-generators:${cdg_version}"

@@ -4,16 +4,4 @@
   "key.aviate_tweaks.modifier_control": "Modifier: Ctrl",
   "key.aviate_tweaks.modifier_shift": "Modifier: Shift",
   "key.aviate_tweaks.undo": "Undo",
-  "item.aviate_tweaks.incomplete_altimeter": "Incomplete Altimeter",
-  "item.aviate_tweaks.incomplete_rangefinder": "Incomplete Rangefinder",
-  "item.aviate_tweaks.incomplete_propeller_blade": "Incomplete Propeller Blade",
-  "item.aviate_tweaks.incomplete_oil_filter": "Incomplete Oil Filter",
-  "item.aviate_tweaks.incomplete_headphones": "Incomplete Headphones",
-  "item.aviate_tweaks.incomplete_radial_engine": "Incomplete Radial Engine",
-  "item.aviate_tweaks.incomplete_inline_engine": "Incomplete Inline Engine",
-  "item.aviate_tweaks.incomplete_v_bank_engine": "Incomplete V Bank Engine",
-  "item.aviate_tweaks.incomplete_boxer_engine": "Incomplete Boxer Engine",
-  "item.aviate_tweaks.incomplete_a_bank_engine": "Incomplete A Bank Engine",
-  "item.aviate_tweaks.incomplete_rotary_engine": "Incomplete Rotary Engine",
-  "item.aviate_tweaks.incomplete_large_radial_engine": "Incomplete Large Radial Engine"
 }

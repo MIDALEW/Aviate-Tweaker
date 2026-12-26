@@ -31,8 +31,7 @@ jobs:
         run: |
           mkdir -p libs
           curl -fL \
-            "https://cdn.discordapp.com/attachments/1582835563113750528/1582915640044294346/create_aviate-0.1.0-beta.jar?ex=6b2bbcd1&is=6b2a6b51&hm=175d4ad82cfe06eed16984d6d91a4ef4d3c7826c056721751a1d3ab9a108ff87" \
-            -o libs/create_aviate-0.1.0-beta.jar
+            "https://cdn.discordapp.com/attachments/1582835563113750528/1582915640044294346/create_aviate-0.1.0-beta.jar?ex=6b305a11&is=6b2f0891&hm=87a25d6f22d3787336d81717655166f77184eadac74b580c73be9d4f123af439"  -o libs/create_aviate-0.1.0-beta.jar
 
       - name: Read mod version
         id: version

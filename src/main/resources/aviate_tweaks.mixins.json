@@ -5,6 +5,7 @@
   "plugin": "com.mdlw.aviatetweaks.compat.AviateTweaksMixinPlugin",
   "compatibilityLevel": "JAVA_21",
   "mixins": [
+    "BearingGateHostChunkMixin",
     "SableBootsGripCompatMixin"
   ],
   "client": [
